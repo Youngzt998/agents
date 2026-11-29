@@ -803,3 +803,10 @@ A proof effort's progress was reported as the share of a tree of obligations tha
 - Root cause: the complaint named the rendered form (a footnote); the assistant removed the source of the rendering instead of the rendering. The build had been changed earlier to render comments as footnotes, which the user had not asked for either.
 - Rule: when the user objects to how something is rendered in one output, change that output's rendering and keep the content; delete content only when the user names the content. `rules/00-communication.md` P12 and P00 cover the spirit; no new rule text proposed yet.
 - Status: open
+
+### A degree word used where a formal-verification claim needed its exact condition
+- Date: 2026-11-29
+- Symptom: listing which kinds of data-dependent access a validator's determinism check can handle, I wrote that three of them were "基本没问题" (roughly "basically no problem"). The author: "不要使用“基本没问题” 这种模糊描述，我们做的是形式化验证，模糊描述会影响严谨性" (English: "do not use vague descriptions such as 'basically no problem'; what we do is formal verification, and vague descriptions damage rigor").
+- Root cause: I summarized a case analysis with a degree word instead of stating its cases. The claim held under one condition (no write to the looked-up table inside the concurrent segment) and had a different outcome outside it; the degree word stood in for that condition and for the second outcome.
+- Rule: none yet.
+- Status: open
