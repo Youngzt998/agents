@@ -57,6 +57,7 @@ read them by path.
 | Checking a paper draft before review or submission | `~/.agents/workflows/paper-quality.md` |
 | Writing or changing code, in any language | `~/.agents/skills/coding/SKILL.md` |
 | Proof assistants | `~/.agents/skills/proof-assistant/SKILL.md` |
+| Tracking the progress of a proof in a proof assistant | `~/.agents/skills/proof-track/SKILL.md` |
 | Academic writing | `~/.agents/skills/paper-writing/SKILL.md` |
 | Reviewing a paper | `~/.agents/skills/paper-review/SKILL.md` |
 | Artifact evaluation review | `~/.agents/skills/artifact-evaluation/SKILL.md` |
