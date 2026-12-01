@@ -803,3 +803,10 @@ A proof effort's progress was reported as the share of a tree of obligations tha
 - Root cause: the complaint named the rendered form (a footnote); the assistant removed the source of the rendering instead of the rendering. The build had been changed earlier to render comments as footnotes, which the user had not asked for either.
 - Rule: when the user objects to how something is rendered in one output, change that output's rendering and keep the content; delete content only when the user names the content. `rules/00-communication.md` P12 and P00 cover the spirit; no new rule text proposed yet.
 - Status: open
+
+### A worked example in a document used letters that the text had not defined
+- Date: 2026-12-01
+- Symptom: A subsection of a design document on a run-time simplification of waits went straight to a before/after pair of programs written with single letters (a position, a count of remaining instances, a step of the threshold), and the terminal explanation of it used the same letters; the author asked what each letter was and ordered the text rewritten: first the situation in plain words, then the symbols defined, then the example.
+- Root cause: The letters were taken over from the mechanism as the code states it and written into the example without a sentence that says what each stands for; the check of new text against "every concept is defined before its first use" was run on the words and not on the letters inside the example and its lead lines.
+- Rule: covered by `rules/10-writing-docs.md` rule 2 (define before use) and by the project's self-check list; the order the author wants for an example is: situation, symbols, example.
+- Status: open
