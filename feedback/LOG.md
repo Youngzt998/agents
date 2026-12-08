@@ -832,3 +832,10 @@ A proof effort's progress was reported as the share of a tree of obligations tha
 - Root cause: The author's mark said that the items enter and named no form. The brief for the section kept the list form of the working document and replaced each written reference by a citation command, by the session's own choice. The same section held related-work text in the author's form (paragraphs, each citation at the name of the work it supports), which was at hand as the model. The record of changes made inside the marked text did not name this change of form, so the author met it in the PDF.
 - Rule: none yet; the author has not said which format is right.
 - Status: open
+
+### Items of a line on slides were joined by middle dots
+- Date: 2026-12-08
+- Symptom: The line above each of three figures on slides read "Triton v3.8.0   ·   TTIR   ·   pass triton-loop-unroll": a compiler version, an IR level and a pass name, held apart by spaced middle dots. The author: "bug case里面的"Triton v3.8.0   ·   TTIR   ·   pass triton-loop-unroll " 这种格式的文字不允许，也就是这种文字 dot 文字 dot，修改格式，并且记一个agents rule并push，这是典型的uncareful ai generated symbol，我不要在任何写doc/做slides的地方出现" (English: "text of the format 'Triton v3.8.0 · TTIR · pass triton-loop-unroll' in the bug cases is not allowed, that is, the form text dot text dot; change the format, record an agents rule and push it; this is a typical careless AI-generated symbol, and I do not want it to appear anywhere that a document is written or slides are made").
+- Root cause: Three items of different kinds stood on one line with a typographic separator between them, in place of the words that say how they relate: which pass, on which IR level, of which compiler version.
+- Rule: `rules/00-communication.md` P30, added on the author's order in the same change. The line now reads "Triton v3.8.0, pass triton-loop-unroll on TTIR".
+- Status: promoted 2026-12-08

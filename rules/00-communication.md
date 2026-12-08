@@ -235,6 +235,26 @@ coding, and all writing").
   Author: "两个dash 太刺眼了，过于明显的ai痕迹，赶紧修改，而且以后的写作都不要用"
   (English: "a pair of dashes is jarring and too obvious a machine tell; fix it now
   and stop using it in future writing").
+- No items joined by middle dots (P30). A line of the form "item · item · item",
+  short items held apart by a middle dot, is a mark of careless machine-generated
+  text. It is banned in every document, slide and figure. Write the items as a
+  phrase with ordinary words and punctuation, or give each item its own label,
+  table cell or text box.
+  - *"Triton v3.8.0   ·   TTIR   ·   pass triton-loop-unroll"*, the line above a
+    figure on a slide.
+  - → *"Triton v3.8.0, pass triton-loop-unroll on TTIR"*
+
+  Reading of the session that recorded this entry, to be struck if wrong: the
+  middle dot as the multiplication sign of a formula, as in a + 32·i + j, is
+  mathematics and stays.
+  Author (2026-12-08): "bug case里面的"Triton v3.8.0   ·   TTIR   ·   pass
+  triton-loop-unroll " 这种格式的文字不允许，也就是这种文字 dot 文字 dot，修改格式，并且记一个agents
+  rule并push，这是典型的uncareful ai generated symbol，我不要在任何写doc/做slides的地方出现"
+  (English: "text of the format 'Triton v3.8.0 · TTIR · pass triton-loop-unroll' in
+  the bug cases is not allowed, that is, the form text dot text dot; change the
+  format, record an agents rule and push it; this is a typical careless
+  AI-generated symbol, and I do not want it to appear anywhere that a document is
+  written or slides are made").
 
 ## Claims
 
