@@ -853,3 +853,10 @@ A proof effort's progress was reported as the share of a tree of obligations tha
 - Root cause: The replacement text ended in a slash and dots, and the session took this end for a sign that the label continues as it stood. The replaced words were the last words of the label, so nothing stood behind them for such a sign to point at, and that reading was never held against the label. The practice for these slides says that a text the author gives stands as typed; it was applied to the words of the text and left out the punctuation at its end.
 - Rule: none yet. What holds for my work from now: a replacement text that the author types is written whole, with the punctuation at its end. Where a part of the typed text could be a sign for something else, the text as typed is the reading taken, and the report says so.
 - Status: open
+
+### A mark the author had ordered in front of a title was dropped when he gave a new title
+- Date: 2026-12-11
+- Symptom: An entry of a table of contents on slides read "<number>: (ongoing) <title>"; the mark "(ongoing)" stood there by an order the author had given three days before. The author then typed new titles for three entries. The entry was written as "<number>: <new title>", and the report named the reading: the mark went with the old title. The author: "toc contribution 3的 in progress 标注漏了" (English: "the in-progress mark of contribution 3 in the table of contents was left out").
+- Root cause: The new title was written over the whole text of the entry behind its number, and the mark was taken for a part of the old title. The mark was a text of its own, put there by an order of its own, and the new order named the title alone. The session did not look up which order had put each part of the replaced text there.
+- Rule: none yet. What holds for my work from now: before a text on a slide or in a document is replaced, each part of the old text is traced to the order that put it there; a part that an order other than the replaced one put there stays, and the report says that it stayed.
+- Status: open
