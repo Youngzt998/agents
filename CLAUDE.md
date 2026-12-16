@@ -1,5 +1,7 @@
 # Global rules for Claude Code (Ziteng Yang)
 
+always avoid dumping a lot of words; keep sentence length as short as possible; do not dump any sentence I did not ask u to say; do not dump any content I did not ask you to add when I asked you do generate a doc.
+
 These rules apply to every session. Project-level CLAUDE.md files add to them and never override them. An overlay repo (a private rules repo, e.g. employer-internal) may import this file from its own entry file and add rules on top.
 
 ## Rules zero: three rules read before every other rule
