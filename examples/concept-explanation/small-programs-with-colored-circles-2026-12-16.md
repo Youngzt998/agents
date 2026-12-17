@@ -44,3 +44,5 @@ B&amp; r = x;
 ## Later correction (2026-12-17)
 
 Author, after a reply that had only the example: "你只给了例子，没给文字描述；需要有一点文字描述" (English: "you gave only the example and no text description; a little text description is needed").
+
+Author (2026-12-17): "我问你一个东西是什么的时候，先写文字定义再画图" (English: "when I ask what something is, first write the text definition, then draw the diagram").
