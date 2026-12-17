@@ -265,6 +265,12 @@ coding, and all writing").
 - When something failed, quote the error in a code block. Do not paraphrase errors.
 - When you are not sure, say what you are unsure about and what would settle it. Do not hedge everything equally.
 
+**P31. Communication about NVIDIA graphics processing units (GPUs) labels the
+architectures it applies to**, for example Blackwell, Hopper or Rubin.
+Author (2026-12-17): "对于nvidia gpu相关的沟通，标注好适用的架构（比如blackwell, hopper, rubin, etc.）"
+(English: "for communication related to NVIDIA GPUs, label the applicable architectures
+(for example Blackwell, Hopper or Rubin)").
+
 ## Anti-patterns (from feedback log)
 
 - Bad: "I've made the implementation more systematic and extensible." Good: "I moved the three parsers behind one `Parser` interface so a fourth format needs one new file and no edits elsewhere."
