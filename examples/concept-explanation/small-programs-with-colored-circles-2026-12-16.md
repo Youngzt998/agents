@@ -40,3 +40,7 @@ B&amp; r = x;
 <div style="margin-top:16px;font-size:14px;color:var(--text-primary)"><span style="border:2px solid #1D9E75;border-radius:999px;padding:0 8px;color:#0F6E56">final overrider</span> D 里最终生效的 f，即 D::f</div>
 <div style="margin-top:10px;font-size:11px;color:var(--text-muted)">GCC 13.3 和 Clang 18.1 实测输出 D::f（置信等级-2）</div>
 ```
+
+## Later correction (2026-12-17)
+
+Author, after a reply that had only the example: "你只给了例子，没给文字描述；需要有一点文字描述" (English: "you gave only the example and no text description; a little text description is needed").
