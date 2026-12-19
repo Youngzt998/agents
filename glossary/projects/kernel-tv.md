@@ -73,3 +73,4 @@ Unfinished:
 | Abstract mode | The FP encoding with opaque values and uninterpreted operations | |
 | Stage 1, 2, 3a, 3b | Coverage milestones in `doc/ttir-modeling.md` section 2 | |
 | M, T, V numbering | Development, testing and validation work items in `doc/roadmap.md` | |
+| realistic impact (of a bug case) | A bug case has realistic impact when a real production use of Triton, in AI infrastructure or elsewhere, is affected by the bug's trigger condition. A bug case is tagged as having realistic impact only after the author has confirmed one such use. The term is defined for bug cases only; its meaning for other concepts is defined separately when the author gives it. | |
